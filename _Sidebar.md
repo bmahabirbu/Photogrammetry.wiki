@@ -1,1 +1,0 @@
-We really value documentation as a record keep for our project
