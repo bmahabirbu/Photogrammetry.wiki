@@ -1,7 +1,7 @@
  Users who are well versed in the field of photogrammetry
 ** Researchers, Students, Professors, Universities
 * * Start-up companies
-* Users who are not well versed in photogrammetry
+* * Users who are not well versed in photogrammetry
 * * Investors
 * * Manufacturers 
 * * Restoration enthusiasts
